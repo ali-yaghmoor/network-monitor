@@ -1,0 +1,12 @@
+devices:
+  - name: core-sw-01
+    host: 192.168.1.1
+    device_type: cisco_ios
+    username: admin
+    password: admin
+
+  - name: core-sw-02
+    host: 192.168.1.2
+    device_type: cisco_ios
+    username: admin
+    password: admin
