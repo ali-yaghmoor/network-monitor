@@ -1,0 +1,54 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Input Errors per Interface",
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          ["NetworkDevices", "InputErrors", "Device", "core-sw-01", "Interface", "GigabitEthernet0/1"],
+          ["NetworkDevices", "InputErrors", "Device", "core-sw-01", "Interface", "GigabitEthernet0/2"],
+          ["NetworkDevices", "InputErrors", "Device", "core-sw-02", "Interface", "GigabitEthernet0/1"]
+        ],
+        "period": 300,
+        "stat": "Sum"
+      }
+    },
+    {
+      "type": "metric",
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "Output Errors per Interface",
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          ["NetworkDevices", "OutputErrors", "Device", "core-sw-01", "Interface", "GigabitEthernet0/1"],
+          ["NetworkDevices", "OutputErrors", "Device", "core-sw-01", "Interface", "GigabitEthernet0/2"],
+          ["NetworkDevices", "OutputErrors", "Device", "core-sw-02", "Interface", "GigabitEthernet0/1"]
+        ],
+        "period": 300,
+        "stat": "Sum"
+      }
+    },
+    {
+      "type": "metric",
+      "width": 24,
+      "height": 6,
+      "properties": {
+        "title": "Packet Throughput",
+        "view": "timeSeries",
+        "stacked": true,
+        "metrics": [
+          ["NetworkDevices", "InputPackets", "Device", "core-sw-01", "Interface", "GigabitEthernet0/1", {"label": "core-sw-01 Gi0/1 in"}],
+          ["NetworkDevices", "OutputPackets", "Device", "core-sw-01", "Interface", "GigabitEthernet0/1", {"label": "core-sw-01 Gi0/1 out"}]
+        ],
+        "period": 300,
+        "stat": "Sum"
+      }
+    }
+  ]
+}
